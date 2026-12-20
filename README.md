@@ -59,6 +59,7 @@
   
 ### Notes
 - **[Logseq](https://logseq.com/)** - is an open-source note-taking and knowledge management application designed for efficient, non-linear note-taking and organization. It empowers users to connect ideas, tasks, and information in a structured and intuitive manner, enhancing their ability to manage and recall knowledge.
+- **[ReMynd](https://remyndai.com/)** - is a macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - **[Draw.io](https://github.com/jgraph/drawio)** - is a free and versatile open-source diagramming application that enables users to create flowcharts, diagrams, and visual representations of concepts or processes. It provides a user-friendly, web-based interface for diagram creation and offers a wide range of shapes, templates, and collaboration features, making it a popular choice for visualizing ideas and data.
 - **[LibreOffice](https://www.libreoffice.org/)** - is a free, open-source office suite for word processing, spreadsheets, and more, offering compatibility with various document formats.
   
